@@ -1,0 +1,31 @@
+# Byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Secrets & local overrides
+.env
+.env.*
+.streamlit/secrets.toml
+
+# OS / IDE metadata
+.DS_Store
+Thumbs.db
+*.bak
+*.tmp
+*.log
+
+# Heavy media / archives excluded from git tracking
+*.mp4
+*.zip
+*.rar
+*.7z

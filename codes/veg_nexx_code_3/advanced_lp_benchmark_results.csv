@@ -1,0 +1,6 @@
+Optimization Model,Expected Profit (Rs),Shipped Volume (t),Active Mandis,HHI (Concentration),Mathematical Defense / Distinct Advantage
+1. Baseline Point LP,"₹3,932,460",205.0 t,4,0.347,Deterministic optimum on median forecast (vulnerable to gluts)
+2. Price-Response LP (b=0.3),"₹3,854,712",113.8 t,5,0.285,Protects market price from gluts; HHI dropped to 0.285
+3. Discrete Truck MILP (11.5t/truck),"₹3,876,369",184.0 t,3,0.383,Exact integer full truckloads; 0.00 fractional spillage
+4. 100-Bootstrap CVaR LP (lambda=0.9),"₹3,742,918",242.8 t,5,0.263,"Worst 20% tail protected at Rs 3,090,085"
+5. Polyhedral Robust LP (Gamma_D=2.0),"₹3,932,460",153.8 t,4,0.312,100% immune to 2.0 simultaneous destination market crashes

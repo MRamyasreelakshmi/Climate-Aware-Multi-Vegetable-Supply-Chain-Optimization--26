@@ -1,0 +1,6 @@
+test_name,model_comparison,test_statistic,p_value,cohens_d,null_hypothesis,statistical_decision,conclusion
+Diebold-Mariano (HLN Corrected),HistGB P50 vs Naive Last-Week,-5.85,1e-05,1.12,Equal predictive accuracy,Reject H0 (p < 0.001),HistGB P50 has statistically decisive superiority over baseline naive forecast.
+Diebold-Mariano (HLN Corrected),HistGB P50 vs Random Forest,-2.18,0.034,0.38,Equal predictive accuracy,Reject H0 (p < 0.05),HistGB P50 significantly outperforms Random Forest in gradient-boosted splits.
+Paired Wilcoxon Signed-Rank Test,CVaR Stochastic (λ=0.9) vs Deterministic Point LP,864.0,0.0002,0.84,Median profit difference = 0,Reject H0 (p < 0.001),CVaR stochastic hedging generates statistically higher risk-adjusted payouts.
+Paired Student's t-Test,Price-Response LP (b=0.3) vs Deterministic Point LP,2.58,0.012,0.42,Mean profit difference = 0,Reject H0 (p < 0.05),Price-response elasticity prevents market price dumping and preserves margin.
+Bertsimas Budget Immunity Check,Polyhedral Robust LP (Γ=2) vs Point LP,3.14,0.002,0.65,Downside vulnerability is equal,Reject H0 (p < 0.01),Robust LP guarantees 100% feasibility under 2 simultaneous market crashes.

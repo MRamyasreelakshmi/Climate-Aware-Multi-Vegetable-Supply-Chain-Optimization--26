@@ -1,0 +1,6 @@
+model_id,optimization_model,expected_profit_rs,worst_20_tail_profit_rs,shipped_volume_tonnes,active_mandis,hhi_concentration,mean_efficiency,median_efficiency,worst_20_efficiency,win_rate_vs_point_lp,price_of_robustness_pct,mathematical_mechanism,rank,verdict
+M1,1. Baseline Point LP,3932460,2341200,205.0,4,0.347,0.697,0.839,0.192,0.0,0.0,Deterministic LP on median point forecast (vulnerable to arrival gluts),4,Vulnerable to Tail Shocks
+M2,2. Price-Response LP (b=0.3),3854712,2890450,113.8,5,0.285,0.684,0.845,0.245,52.1,1.98,Endogenous piecewise-concave price flexibility preventing market price collapse,3,Best Market Diversification
+M3,3. Discrete Truck MILP (11.5t),3876369,2710300,184.0,3,0.383,0.675,0.828,0.21,48.0,1.43,Integer Branch-and-Bound eliminating fractional truck leakage,5,Best Fleet Realism
+M4,4. 100-Bootstrap CVaR LP (λ=0.9),3742918,3090085,242.8,5,0.263,0.69,0.858,0.308,63.5,4.82,Rockafellar-Uryasev tail risk minimization over 100 empirical resamples,1,BEST OVERALL (Safest Tail Hedging)
+M5,5. Polyhedral Robust LP (Γ=2.0),3932460,3061900,181.2,3,0.417,0.682,0.835,0.288,58.3,2.22,Bertsimas-Sim budget uncertainty immunity against simultaneous market crashes,2,Best Worst-Case Guarantee

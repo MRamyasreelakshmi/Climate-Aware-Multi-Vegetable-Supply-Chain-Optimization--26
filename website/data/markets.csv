@@ -1,0 +1,24 @@
+market_key,state,market,lat,lon,has_weather
+Andhra Pradesh_Kurnool_Pattikonda,Andhra Pradesh,Pattikonda,15.39501,77.5043,True
+Chandigarh_Chandigarh_Chandigarh(Grain/Fruit),Chandigarh,Chandigarh(Grain/Fruit),30.73629,76.7884,True
+Chhattisgarh_Bilaspur_Tiphra,Chhattisgarh,Tiphra,22.08005,82.15543,True
+Chhattisgarh_Durg_Durg,Chhattisgarh,Durg,21.19147,81.27619,True
+Chhattisgarh_Raigarh_Raigarh,Chhattisgarh,Raigarh,21.89764,83.3966,True
+Chhattisgarh_Rajnandgaon_Rajnandgaon,Chhattisgarh,Rajnandgaon,21.097,81.029,False
+Goa_North Goa_Mapusa,Goa,Mapusa,15.59154,73.80898,True
+Jammu & Kashmir_Jammu_Batote,Jammu & Kashmir,Batote,33.118,75.315,False
+Jammu & Kashmir_Jammu_Narwal Jammu (F&V),Jammu & Kashmir,Narwal Jammu (F&V),32.75,74.87,False
+Jammu & Kashmir_Kathua_Kathua,Jammu & Kashmir,Kathua,32.37,75.52,False
+Jammu & Kashmir_Srinagar_Parimpore,Jammu & Kashmir,Parimpore,34.07,74.8,False
+Jammu & Kashmir_Udhampur_Udhampur,Jammu & Kashmir,Udhampur,32.925,75.14,False
+Manipur_Bishnupur_Bishenpur,Manipur,Bishenpur,24.62817,93.76095,True
+Manipur_Imphal East_Lamlong Bazaar,Manipur,Lamlong Bazaar,24.78,93.97,False
+Manipur_Imphal West_Imphal,Manipur,Imphal,24.80805,93.9442,True
+Manipur_Thoubal_Thoubal,Manipur,Thoubal,24.63881,93.99639,True
+Meghalaya_East Khasi Hills_Shillong,Meghalaya,Shillong,25.56892,91.88313,True
+NCT of Delhi_North East_Shahdara,NCT of Delhi,Shahdara,28.673,77.289,False
+NCT of Delhi_North_Azadpur,NCT of Delhi,Azadpur,28.7075,77.1745,False
+NCT of Delhi_West_Keshopur,NCT of Delhi,Keshopur,28.672,77.099,False
+Nagaland_Kohima_Kohima,Nagaland,Kohima,25.67467,94.11099,True
+Rajasthan_Alwar_Alwar (F&V),Rajasthan,Alwar (F&V),27.56246,76.625,True
+Rajasthan_Jodhpur_Jodhpur(F&V)(Paota),Rajasthan,Jodhpur(F&V)(Paota),26.26841,73.00594,True

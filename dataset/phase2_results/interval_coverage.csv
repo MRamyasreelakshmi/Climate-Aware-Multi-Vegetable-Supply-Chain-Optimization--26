@@ -1,0 +1,5 @@
+,test coverage,mean width (log)
+raw P10-P90,0.72,0.664
+lambda-scaling (lam=1.05),0.743,0.697
+CQR (conformal),0.733,0.668
+rolling CQR (last 350 scores),0.779,0.842

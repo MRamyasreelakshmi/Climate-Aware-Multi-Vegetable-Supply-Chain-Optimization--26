@@ -1,0 +1,6 @@
+model,WAPE,RMSE,R2_pooled_raw,R2_log,R2_within_series
+naive (last week),0.335,122.968,0.705,0.911,0.215
+roll4 mean,0.359,127.274,0.684,0.891,0.036
+Ridge,0.31,113.489,0.748,0.919,0.286
+Random Forest,0.299,109.334,0.766,0.917,0.268
+HistGB median (P50),0.293,108.65,0.769,0.921,0.298

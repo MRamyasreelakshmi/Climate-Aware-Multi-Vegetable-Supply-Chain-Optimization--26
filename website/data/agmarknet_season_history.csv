@@ -1,0 +1,138 @@
+Commodity_Group,Commodity,MSP,Kharif_Price,Kharif_Arrival,Rabi_Price,Rabi_Arrival,Year
+Cereals,Barley(Jau),1600.0,,,1951.81,238827.7,2021-22
+Cereals,Jowar(Sorghum),2738.0,2451.4,316909.84,,,2021-22
+Cereals,Maize,1870.0,1768.03,5330076.79,,,2021-22
+Cereals,Paddy(Common),1940.0,1981.56,23826270.33,,,2021-22
+Cereals,Ragi(Finger Millet),3377.0,2351.26,64623.5,,,2021-22
+Cereals,Wheat,1975.0,,,1969.85,21295109.68,2021-22
+Fibre Crops,Cotton,5726.0,8616.88,3618402.06,,,2021-22
+Fibre Crops,Jute,4500.0,,,6277.73,92889.0,2021-22
+Oil Seeds,Copra,10335.0,,,13608.28,79976.56,2021-22
+Oil Seeds,Groundnut,5550.0,5594.78,1975696.4,,,2021-22
+Oil Seeds,Mustard,4650.0,,,6467.59,3054632.25,2021-22
+Oil Seeds,Niger Seed(Ramtil),6930.0,6488.74,4863.47,,,2021-22
+Oil Seeds,Safflower,5327.0,,,4995.43,5122.68,2021-22
+Oil Seeds,"Sesamum(Sesame,Gingelly,Til)",7307.0,10312.44,247135.56,,,2021-22
+Oil Seeds,Soyabean,3950.0,5777.87,4911200.6,,,2021-22
+Oil Seeds,Sunflower/Sunflower Seed,5388.0,5741.09,65829.91,,,2021-22
+Oil Seeds,Toria,4650.0,,,6543.15,8515.53,2021-22
+Others,Sugarcane,285.0,308.07,32430.5,,,2021-22
+Pulses,Bengal Gram(Gram)(Whole),5100.0,,,4815.95,2150884.49,2021-22
+Pulses,Black Gram(Urd Beans)(Whole),6300.0,,,5810.11,519898.55,2021-22
+Pulses,Green Gram(Moong)(Whole),7275.0,,,6095.99,696703.03,2021-22
+Pulses,Lentil(Masur)(Whole),5100.0,,,6241.43,529906.07,2021-22
+Pulses,Red gram/Arhar/Tur(whole),6300.0,6066.41,1214583.17,,,2021-22
+Cereals,Barley(Jau),1735.0,,,2527.0,342058.74,2022-23
+Cereals,Jowar(Sorghum),2970.0,3617.43,290245.34,,,2022-23
+Cereals,Maize,1962.0,1921.1,6535677.07,,,2022-23
+Cereals,Paddy(Common),2040.0,2159.43,31760458.09,,,2022-23
+Cereals,Ragi(Finger Millet),3578.0,3145.7,43598.07,,,2022-23
+Cereals,Wheat,2125.0,,,2173.77,26930519.93,2022-23
+Fibre Crops,Cotton,6080.0,7828.14,3959422.67,,,2022-23
+Fibre Crops,Jute,4500.0,,,5571.29,91898.71,2022-23
+Oil Seeds,Copra,10335.0,,,10308.81,72186.61,2022-23
+Oil Seeds,Groundnut,5850.0,6222.37,2087361.08,,,2022-23
+Oil Seeds,Mustard,5050.0,,,5884.73,3829519.14,2022-23
+Oil Seeds,Niger Seed(Ramtil),7287.0,6820.49,7003.4,,,2022-23
+Oil Seeds,Safflower,5441.0,,,4745.01,7316.37,2022-23
+Oil Seeds,"Sesamum(Sesame,Gingelly,Til)",7830.0,13171.76,229368.3,,,2022-23
+Oil Seeds,Soyabean,4300.0,5025.61,6047304.28,,,2022-23
+Oil Seeds,Sunflower/Sunflower Seed,6400.0,4869.34,75814.49,,,2022-23
+Oil Seeds,Toria,4650.0,,,5076.85,534.58,2022-23
+Others,Sugarcane,285.0,282.41,25963.5,,,2022-23
+Pulses,Bengal Gram(Gram)(Whole),5230.0,,,4742.04,2607937.47,2022-23
+Pulses,Black Gram(Urd Beans)(Whole),6600.0,,,6226.42,639239.0,2022-23
+Pulses,Green Gram(Moong)(Whole),7755.0,,,6428.75,687721.65,2022-23
+Pulses,Lentil(Masur)(Whole),5500.0,,,6312.68,873689.86,2022-23
+Pulses,Red gram/Arhar/Tur(whole),6600.0,7631.23,887376.07,,,2022-23
+Cereals,Barley(Jau),1735.0,,,1887.63,561185.44,2023-24
+Cereals,Jowar(Sorghum),3180.0,3330.44,360521.33,,,2023-24
+Cereals,Maize,2090.0,2081.44,7105818.29,,,2023-24
+Cereals,Paddy(Common),2183.0,2323.9,33282705.45,,,2023-24
+Cereals,Ragi(Finger Millet),3846.0,3207.36,46017.6,,,2023-24
+Cereals,Wheat,2125.0,,,2262.35,26945606.66,2023-24
+Fibre Crops,Cotton,6620.0,6885.07,3256277.34,,,2023-24
+Fibre Crops,Jute,4750.0,,,5074.28,80416.67,2023-24
+Oil Seeds,Copra,10590.0,,,8212.62,79696.45,2023-24
+Oil Seeds,Groundnut,6377.0,6084.62,2107547.92,,,2023-24
+Oil Seeds,Mustard,5450.0,,,5003.25,3256267.11,2023-24
+Oil Seeds,Niger Seed(Ramtil),7734.0,7733.5,1128.26,,,2023-24
+Oil Seeds,Safflower,5650.0,,,4292.24,10882.31,2023-24
+Oil Seeds,"Sesamum(Sesame,Gingelly,Til)",8635.0,13378.05,265401.07,,,2023-24
+Oil Seeds,Soyabean,4600.0,4485.45,6597190.71,,,2023-24
+Oil Seeds,Sunflower/Sunflower Seed,6400.0,5860.45,53772.59,,,2023-24
+Oil Seeds,Toria,4650.0,,,4447.09,1765.08,2023-24
+Others,Sugarcane,285.0,294.92,33273.43,,,2023-24
+Pulses,Bengal Gram(Gram)(Whole),5335.0,,,5380.16,1945485.03,2023-24
+Pulses,Black Gram(Urd Beans)(Whole),6950.0,,,7761.89,505421.42,2023-24
+Pulses,Green Gram(Moong)(Whole),8558.0,,,7772.31,618766.1,2023-24
+Pulses,Lentil(Masur)(Whole),6000.0,,,5857.54,819707.02,2023-24
+Pulses,Red gram/Arhar/Tur(whole),7000.0,9884.22,884445.84,,,2023-24
+Cereals,Barley(Jau),1850.0,,,1954.83,414041.91,2024-25
+Cereals,Jowar(Sorghum),3371.0,3321.71,206212.3,,,2024-25
+Cereals,Maize,2225.0,2171.09,9767708.82,,,2024-25
+Cereals,Paddy(Common),2300.0,2381.23,26356651.27,,,2024-25
+Cereals,Ragi(Finger Millet),4290.0,3199.06,33553.41,,,2024-25
+Cereals,Wheat,2275.0,,,2461.92,27267698.25,2024-25
+Fibre Crops,Cotton,7121.0,7178.04,3658947.43,,,2024-25
+Fibre Crops,Jute,4750.0,,,5290.69,97244.3,2024-25
+Oil Seeds,Copra,10590.0,,,10834.31,129904.7,2024-25
+Oil Seeds,Groundnut,6783.0,5334.93,2075312.38,,,2024-25
+Oil Seeds,Mustard,5650.0,,,5512.04,2687281.9,2024-25
+Oil Seeds,Niger Seed(Ramtil),8717.0,7823.61,759.1,,,2024-25
+Oil Seeds,Safflower,5800.0,,,5720.76,6592.68,2024-25
+Oil Seeds,"Sesamum(Sesame,Gingelly,Til)",9267.0,10484.34,245432.71,,,2024-25
+Oil Seeds,Soyabean,4892.0,4145.16,5566255.85,,,2024-25
+Oil Seeds,Sunflower/Sunflower Seed,7280.0,6997.52,61707.79,,,2024-25
+Oil Seeds,Toria,4650.0,,,5571.95,373.0,2024-25
+Others,Sugarcane,285.0,342.59,1961.4,,,2024-25
+Pulses,Bengal Gram(Gram)(Whole),5440.0,,,6163.59,1774081.23,2024-25
+Pulses,Black Gram(Urd Beans)(Whole),7400.0,,,7504.97,422903.62,2024-25
+Pulses,Green Gram(Moong)(Whole),8682.0,,,7405.15,734627.74,2024-25
+Pulses,Lentil(Masur)(Whole),6425.0,,,6147.02,558895.78,2024-25
+Pulses,Red gram/Arhar/Tur(whole),7550.0,7558.24,619578.2,,,2024-25
+Cereals,Barley(Jau),1980.0,,,2096.55,358123.14,2025-26
+Cereals,Jowar(Sorghum),3699.0,4098.85,104884.95,,,2025-26
+Cereals,Maize,2400.0,1787.78,10168688.56,,,2025-26
+Cereals,Paddy(Common),2369.0,2490.57,29611382.28,,,2025-26
+Cereals,Ragi(Finger Millet),4886.0,3512.55,30959.09,,,2025-26
+Cereals,Wheat,2425.0,,,2488.44,27492037.18,2025-26
+Fibre Crops,Cotton,7710.0,7502.05,2051261.79,,,2025-26
+Fibre Crops,Jute,5650.0,,,7101.69,50139.05,2025-26
+Oil Seeds,Copra,12100.0,,,17930.44,22193.07,2025-26
+Oil Seeds,Groundnut,7263.0,6470.39,1023679.22,,,2025-26
+Oil Seeds,Mustard,5950.0,,,6114.38,2612580.95,2025-26
+Oil Seeds,Niger Seed(Ramtil),9537.0,9772.56,769.64,,,2025-26
+Oil Seeds,Safflower,5940.0,,,6558.66,3779.66,2025-26
+Oil Seeds,"Sesamum(Sesame,Gingelly,Til)",9846.0,11367.38,136054.15,,,2025-26
+Oil Seeds,Soyabean,5328.0,5046.12,3905112.28,,,2025-26
+Oil Seeds,Sunflower/Sunflower Seed,7721.0,7296.17,98471.09,,,2025-26
+Oil Seeds,Toria,4650.0,,,5839.83,121.09,2025-26
+Others,Sugarcane,285.0,329.5,260861.8,,,2025-26
+Pulses,Bengal Gram(Gram)(Whole),5650.0,,,5680.5,1579744.3,2025-26
+Pulses,Black Gram(Urd Beans)(Whole),7800.0,,,6833.87,320146.98,2025-26
+Pulses,Green Gram(Moong)(Whole),8768.0,,,6951.26,492810.9,2025-26
+Pulses,Lentil(Masur)(Whole),6700.0,,,6623.31,357611.02,2025-26
+Pulses,Red gram/Arhar/Tur(whole),8000.0,7481.72,645317.04,,,2025-26
+Cereals,Barley(Jau),2150.0,,,2079.48,220714.06,2026-27
+Cereals,Jowar(Sorghum),4023.0,3951.95,22591.36,,,2026-27
+Cereals,Maize,2410.0,2501.06,2715351.5,,,2026-27
+Cereals,Paddy(Common),2441.0,2919.45,8917495.79,,,2026-27
+Cereals,Ragi(Finger Millet),5205.0,3609.8,7850.45,,,2026-27
+Cereals,Wheat,2585.0,,,2523.74,18750823.38,2026-27
+Fibre Crops,Cotton,8267.0,8942.18,551924.2,,,2026-27
+Fibre Crops,Jute,5650.0,,,696.59,46.9,2026-27
+Oil Seeds,Copra,12100.0,,,23693.94,32355.29,2026-27
+Oil Seeds,Groundnut,7517.0,7350.31,286739.98,,,2026-27
+Oil Seeds,Mustard,6200.0,,,6898.57,970298.15,2026-27
+Oil Seeds,Niger Seed(Ramtil),10052.0,5677.72,156.77,,,2026-27
+Oil Seeds,Safflower,6540.0,,,6864.39,11739.98,2026-27
+Oil Seeds,"Sesamum(Sesame,Gingelly,Til)",10346.0,13787.75,33022.54,,,2026-27
+Oil Seeds,Soyabean,5708.0,6649.94,1516974.95,,,2026-27
+Oil Seeds,Sunflower/Sunflower Seed,8343.0,7622.41,3908.56,,,2026-27
+Others,Sugarcane,285.0,371.67,120.0,,,2026-27
+Pulses,Bengal Gram(Gram)(Whole),5875.0,,,5860.11,867437.9,2026-27
+Pulses,Black Gram(Urd Beans)(Whole),8200.0,,,8642.17,601618.87,2026-27
+Pulses,Green Gram(Moong)(Whole),8780.0,,,7576.19,800234.68,2026-27
+Pulses,Lentil(Masur)(Whole),7000.0,,,7313.28,169428.11,2026-27
+Pulses,Red gram/Arhar/Tur(whole),8450.0,9437.99,70056.0,,,2026-27

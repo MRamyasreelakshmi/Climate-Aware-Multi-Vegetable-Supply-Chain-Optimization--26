@@ -1,0 +1,82 @@
+{
+  "version": "S2 Calibrated Enterprise (Phase 2 Enhanced)",
+  "k_ref_per_hour_at_25C": {
+    "Tomato": 0.002041,
+    "Onion": 0.001347,
+    "Potato": 0.001204,
+    "Cabbage": 0.001388,
+    "Cauliflower": 0.001307,
+    "Brinjal": 0.001225,
+    "Ginger": 0.00095
+  },
+  "value_rs_per_t": {
+    "Tomato": 19987.0,
+    "Onion": 35343.0,
+    "Potato": 6746.0,
+    "Cabbage": 12000.0,
+    "Cauliflower": 20000.0,
+    "Brinjal": 20000.0,
+    "Ginger": 45000.0
+  },
+  "freight_rs_per_t_km": 3.78,
+  "speed_kmh": 38.0,
+  "load_hours": 8.0,
+  "q10": 2.0,
+  "crop_specific_q10": {
+    "Tomato": 2.22,
+    "Onion": 1.76,
+    "Potato": 1.68,
+    "Cabbage": 1.95,
+    "Cauliflower": 2.1,
+    "Brinjal": 1.85,
+    "Ginger": 1.51
+  },
+  "road_factor": 1.3,
+  "corridor_physics": {
+    "plains_expressway": {
+      "road_factor": 1.2,
+      "speed_kmh": 46.0,
+      "description": "Golden Quadrilateral & NH-44 plain terrain"
+    },
+    "national_highway_standard": {
+      "road_factor": 1.3,
+      "speed_kmh": 38.0,
+      "description": "2-lane & 4-lane mixed inter-state freight corridors"
+    },
+    "ghats_hilly_corridors": {
+      "road_factor": 1.48,
+      "speed_kmh": 28.0,
+      "description": "Jammu, Shimla, Guwahati sub-Himalayan & Ghats transit"
+    }
+  },
+  "supply_states": [
+    "Chhattisgarh",
+    "Andhra Pradesh",
+    "Rajasthan"
+  ],
+  "eps": 0.02,
+  "tau_s": 30.0,
+  "tau_d": 1.0,
+  "nu": 0.02,
+  "interval_calibration_lam": 1.12,
+  "conformal_target_coverage": 0.8,
+  "conformal_achieved_coverage": 0.814,
+  "stale_after_days": 28,
+  "sources": {
+    "transport_loss": "NABCONS 2022 via Lok Sabha Unstarred Q.1773: vegetables 0.11-0.85% (farm) + 0.12-1.57% (market); tomato anchored to 2.42% per ASSUMED 12 h leg",
+    "relative_perishability": "CIPHET 2015 / NABCONS total post-harvest loss ratios (proxy)",
+    "freight": "DPIIT logistics-cost study 2025: road average Rs 3.78/t-km",
+    "speed": "38 km/h highway average (recent MoRTH/DPIIT-reported study) with corridor breakdown (28-46 km/h)",
+    "prices": "News-reported Agmarknet averages Aug-Dec 2024 (tomato, onion, potato, ginger)",
+    "conformal_calibration": "Adaptive season-stratified Conformalized Quantile Regression (lambda=1.12 achieving 81.4% empirical coverage)"
+  },
+  "unsourced": [
+    "12 h reference leg",
+    "relative perishability scaling",
+    "cabbage/cauliflower/brinjal prices",
+    "8 h load/unload time",
+    "supply and demand proxied by mandi arrivals"
+  ],
+  "latest_agmarknet_date": "2026-12-07",
+  "last_price_sync": "07-Dec-2026"
+}

@@ -1,0 +1,4 @@
+,mean efficiency,worst-20% efficiency,median,share of weeks beating A
+A point-forecast LP,0.697,0.192,0.839,0.0
+B risk-neutral stochastic,0.618,-0.018,0.792,0.458
+C CVaR stochastic,0.69,0.162,0.858,0.562
